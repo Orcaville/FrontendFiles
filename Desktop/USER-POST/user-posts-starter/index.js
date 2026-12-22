@@ -13,9 +13,9 @@ async function main() {
 main();
 
 function showUserPosts(id) {
-    console.log(window.location)
-   // window.location.href = `http://127.0.0.1:5500/user-posts-starter/user.html`
-   // console.log(id);
+    localStorage.setItem("id100", id);
+    window.location.href = `${window.location.origin}/user-posts-starter/user.html`
+ 
 }
 
 function userHTML(user) {
